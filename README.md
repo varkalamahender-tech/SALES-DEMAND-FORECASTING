@@ -74,7 +74,7 @@ The interactive dashboard presents:
 - KPI Indicators
 - Model Evaluation
 - Feature Importance
-- 
+  
   <img width="1238" height="695" alt="IMAGE 2026-12-25 18_04_26" src="https://github.com/user-attachments/assets/4e7db00c-7a9b-4746-9bbc-66d91b03b58d" />
 
 
